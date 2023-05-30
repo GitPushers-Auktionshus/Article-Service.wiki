@@ -15,7 +15,7 @@ Modtager et JSON-dokument med denne format:
 {
 	"Name": "string",
 	"NoReserve": bool,
-	"EstimatedPrice": int,
+	"EstimatedPrice": double,
 	"Description": "string",
 	"Category": "string",
 	"Sold": bool,
